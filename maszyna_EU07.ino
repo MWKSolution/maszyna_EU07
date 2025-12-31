@@ -1,4 +1,4 @@
-// Data to sent from/to Maszyna
+// Data to sent from/to Maszyna ...
 volatile uint8_t fromMaszyna[52] = { 0 };
 volatile uint8_t toMaszyna[20] = { 0 };
 
